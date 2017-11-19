@@ -1,5 +1,3 @@
-# Uploading Scores
-
 Before uploading your scores, you will need to download a small program which can be found on the [release page](https://github.com/christopher-dG/unnoticed/releases/latest). There are two options:
 
 ## `osu-scan`
