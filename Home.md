@@ -1,1 +1,3 @@
-Welcome to the unnoticed wiki!
+# Contents
+
+* [[Uploading Scores|uploading-scores]]
