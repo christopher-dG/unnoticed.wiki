@@ -10,6 +10,10 @@ This version runs continuously, and uploads scores every time your scores databa
 
 Regardless of the version you downloaded, you can run it by simply executing the file (double clicking on Windows).
 
+## Note
+
+When osu! is running, your scores database (`scores.db`) is not updated after each play, it's only modified when you exit osu!. This means that there's no use trying to upload your scores after each play, unless you want to restart osu! every time.
+
 ## osu! Install Folder
 
 Your osu! database files (`osu!.db` and `scores.db`) are expected to be in the following locations:
