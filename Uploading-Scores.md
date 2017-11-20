@@ -8,9 +8,10 @@ This is the simpler of the two. When you run this program, your scores are uploa
 
 This version runs continuously, and uploads scores every time your scores database file (`scores.db`) is modified. You can leave this running in the background and forget about it.
 
+`darwin` means MacOS, `386` means 32-bit, and `amd64` means 64-bit.  
 Regardless of the version you downloaded, you can run it by simply executing the file (double clicking on Windows).
 
-## Note
+## `score.db` Updates
 
 When osu! is running, your scores database (`scores.db`) is not updated after each play, it's only modified when you exit osu!. This means that there's no use trying to upload your scores after each play, unless you want to restart osu! every time.
 
@@ -34,4 +35,4 @@ All of the program's output is saved in a log file. It can be found here:
 
 ## Security Concerns
 
-You might be asking "Why should I run this random program you're giving me?", and I don't blame you. Any antivirus software you're running (including Windows Defender) will probably try to stop you from running the program, because it comes from an unknown source. If you're worried about this (I would be), I encourage you to audit [my code](https://github.com/christopher-dG/unnoticed/blob/master/client). However, this isn't enough. How do you know that the program you downloaded was actually compiled from that code? To verify this, you can go to the Travis CI build for the latest release [here](https://travis-ci.org/christopher-dG/unnoticed/jobs/302794122#L1638-L1653), where the MD5 checksum of each executable can be seen (if this link becomes out of date, please ping me in an issue or on Discord). Then, compute the checksum on your local version, and compare ([this site](http://onlinemd5.com) lets you upload a file to get the checksum). If they match, then you know that the program you've downloaded was built from the code in this repository. Alternatively, you can compile the code yourself.
+You might be asking "Why should I run this random program you're giving me?", and I don't blame you. Any antivirus software you're running (including Windows Defender) will probably try to stop you from running the program, because it comes from an unknown source. If you're worried about this (I would be), I encourage you to audit [my code](https://github.com/christopher-dG/unnoticed/blob/master/client). However, this isn't enough. How do you know that the program you downloaded was actually compiled from that code? To verify this, you can go to the Travis CI build for the latest release [here](https://travis-ci.org/christopher-dG/unnoticed/jobs/305015100#L1621-L1636), where the MD5 checksum of each executable can be seen (if this link becomes out of date, please ping me in an issue or on Discord). Then, compute the checksum on your local version, and compare ([this site](http://onlinemd5.com) lets you upload a file to get the checksum). If they match, then you know that the program you've downloaded was built from the code in this repository. Alternatively, you can compile the code yourself.
