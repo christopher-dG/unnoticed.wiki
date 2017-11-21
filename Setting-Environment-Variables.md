@@ -20,10 +20,12 @@ This guide is for Windows 10 but probably applies to earlier versions, or at the
 
 ## MacOS/Linux
 
-1. Add the following line to `/home/$USER/.bashrc`:
+1. Add a line like this to your `$HOME/.bashrc`:
 
 ```sh
-export OSU_ROOT=/path/to/your/install
+export NAME=value
 ```
+
+For example: `export OSU_ROOT=$HOME/osu!` or `export UNNOTICED_FORCE_DEFAULT_PARSING=true`.
 
 If you use a shell other than Bash, you'll need to add this to a different file, but at that point it's quite likely that you already know how to set environment variables.
