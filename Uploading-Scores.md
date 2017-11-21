@@ -13,7 +13,7 @@ Regardless of the version you downloaded, you can run it by simply executing the
 
 ## Troubleshooting
 
-On certain rare occasions, your database files can't be parsed. If you see a lot of weird messages such as `map XXX: EOF`, a good first step is to refresh your map database from osu! by pressing `F5` in the beatmap selection menu. 
+On certain rare occasions, your database files can't be parsed. If you see a lot of weird messages such as `map XXX: EOF`, a good first step is to refresh your map database from osu! by pressing `F5` in the beatmap selection menu. If that still doesn't work, feel free to [[get in touch|Contact]].
 
 ## `score.db` Updates
 
@@ -28,7 +28,7 @@ Your osu! database files (`osu!.db` and `scores.db`) are expected to be in the f
 * **Linux**: `./` (whichever directory you ran the program from)
 
 If this is not the case, then you will be prompted to enter the directory location when you run the program.
-If that's too much hassle, you can set a system variable called `OSU_ROOT` containing the location. For more information about that, see [[Setting System Variables|setting-system-variables]].
+If that's too much hassle, you can set a system variable called `OSU_ROOT` containing the location. For more information about that, see [[Setting Environment Variables|setting-environment-variables]].
 
 ## Log File
 
