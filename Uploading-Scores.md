@@ -13,7 +13,7 @@ Regardless of the version you downloaded, you can run it by simply executing the
 
 ## Troubleshooting
 
-On certain rare occasions, your database files can't be parsed. If you see a lot of weird messages such as `map XXX: EOF`, a good first step is to refresh your map database from osu! by pressing `F5` in the beatmap selection menu. If that still doesn't work, feel free to [[get in touch|Contact]].
+On certain rare occasions, your database files can't be parsed. If you see a lot of weird messages such as `map XXX: EOF`, a good first step is to refresh your map database from osu! by pressing `F5` in the beatmap selection menu. If that still doesn't work, feel free to ask for help in a [new issue](https://github.com/christopher-dG/unnoticed/issues/new) or on [Discord](https://discord.gg/F8GqFMF).
 
 ## `score.db` Updates
 
