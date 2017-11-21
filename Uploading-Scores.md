@@ -6,7 +6,7 @@ This is the simpler of the two. When you run this program, your scores are uploa
 
 ## `osu-watch`
 
-This version runs continuously, and uploads scores whenever your scores database file (`scores.db`) is modified. You can leave this running in the background and forget about it.
+This version runs continuously, and uploads scores whenever a change is made to your scores database file (`scores.db`). You can leave this running in the background and forget about it.
 
 `darwin` means MacOS, `386` means 32-bit, and `amd64` means 64-bit.  
 Regardless of the version you downloaded, you can run it by simply executing the file (double clicking on Windows).
