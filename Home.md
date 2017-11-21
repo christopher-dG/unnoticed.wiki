@@ -5,4 +5,4 @@
 * [[Uploading Scores|uploading-scores]]
 * [[Viewing Leaderboards|viewing-leaderboards]]
 * [[API|api]]
-* [[Setting System Variables|setting-system-variables]]
+* [[Setting Environment Variables|setting-environment-variables]]
