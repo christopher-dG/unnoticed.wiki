@@ -10,7 +10,7 @@ This guide is for Windows 10 but probably applies to earlier versions, or at the
 
 ![2](https://i.imgur.com/2VM0vYm.png)
 
-3. In the "Variable name" box, enter `OSU_ROOT` (or something else if you're trying to set a different variable). In the "Variable value" box, enter the path to your osu! installation. Then, press "OK".
+3. In the "Variable name" box, enter the name of the variable you want to set (probably `OSU_ROOT` or `UNNOTICED_FORCE_DEFAULT_PARSING`). In the "Variable value" box, enter the path to your osu! installation (or in the case of `UNNOTICED_FORCE_DEFAULT_PARSING`, anything at all). Then, press "OK".
 
 ![3](https://i.imgur.com/iT5FpBt.png)
 
