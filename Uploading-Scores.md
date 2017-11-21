@@ -11,14 +11,6 @@ This version runs continuously, and uploads scores whenever a change is made to 
 `darwin` means MacOS, `386` means 32-bit, and `amd64` means 64-bit.  
 Regardless of the version you downloaded, you can run it by simply executing the file (double clicking on Windows).
 
-## Troubleshooting
-
-On certain rare occasions, your database files can't be parsed. If you see a lot of weird messages such as `map XXX: EOF`, a good first step is to refresh your map database from osu! by pressing `F5` in the beatmap selection menu. If that still doesn't work, feel free to ask for help in a [new issue](https://github.com/christopher-dG/unnoticed/issues/new) or on [Discord](https://discord.gg/F8GqFMF).
-
-## `score.db` Updates
-
-When osu! is running, your score database (`scores.db`) is not updated after each play, it's only modified when you exit osu!. This means that there's no use trying to upload your scores after each play, unless you want to restart osu! every time.
-
 ## osu! Install Folder
 
 Your osu! database files (`osu!.db` and `scores.db`) are expected to be in the following locations:
@@ -36,6 +28,18 @@ All of the program's output is saved in a log file. It can be found here:
 * **Windows**: `C:\\Users\YourUsername\AppData\Local\Temp\osu-{scan,watch}.log`
 * **MacOS**: `$TMPDIR/osu-{scan,watch}.log` (type `echo $TMPDIR` in Terminal to get the actual location)
 * **Linux**: `/tmp/osu-{scan,watch}.log`
+
+## Troubleshooting
+
+If you see a lot of weird messages such as `map 123: ABC`, a good first step is to refresh your map database from osu! by pressing `F5` in the beatmap selection menu. If that still doesn't work, feel free to ask for help in a [new issue](https://github.com/christopher-dG/unnoticed/issues/new) or on [Discord](https://discord.gg/F8GqFMF). However if you're on MacOS, do read [MacOS/OSX](#macososx) first.
+
+## MacOS/OSX
+
+It would appear that on MacOS, `osu!.db` follows a slightly different format and as such needs to be parsed with a different method. This is accounted for, but if you are having problems, it could be that your database file actually follows the normal format. To use the default parsing method on MacOS, set the `UNNOTICED_FORCE_DEFAULT_PARSING` environment variable to any value (see [[Setting Environment Variables|setting-environment-variables]] if necessary) and then try again.
+
+## `score.db` Updates
+
+When osu! is running, your score database (`scores.db`) is not updated after each play, it's only modified when you exit osu!. This means that there's no use trying to upload your scores after each play, unless you want to restart osu! every time.
 
 ## Security Concerns
 
