@@ -31,7 +31,7 @@ All of the program's output is saved in a log file. It can be found here:
 
 ## Troubleshooting
 
-If you see a lot of weird messages such as `map 123: ABC`, a good first step is to refresh your map database from osu! by pressing `F5` in the beatmap selection menu. If that still doesn't work, feel free to ask for help in a [new issue](https://github.com/christopher-dG/unnoticed/issues/new) or on [Discord](https://discord.gg/F8GqFMF). However if you're on MacOS, do read [MacOS/OSX](#macososx) first.
+If you see a lot of weird messages such as `map 123: ABC`, a good first step is to refresh your map database from osu! by pressing `F5` in the beatmap selection menu. If that still doesn't work, feel free to ask for help in a [new issue](https://github.com/christopher-dG/unnoticed/issues/new) or on [Discord](https://discord.gg/MbJpPMG). However if you're on MacOS, do read [MacOS/OSX](#macososx) first.
 
 ## MacOS/OSX
 
