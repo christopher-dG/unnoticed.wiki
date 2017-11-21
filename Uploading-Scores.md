@@ -25,7 +25,7 @@ If that's too much hassle, you can set a system variable called `OSU_ROOT` conta
 ## Log File
 
 All of the program's output is saved in a log file. It can be found here:
-* **Windows**: `C:\\Users\YourUsername\AppData\Local\Temp\osu-{scan,watch}.log`
+* **Windows**: `C:\Users\YourUsername\AppData\Local\Temp\osu-{scan,watch}.log`
 * **MacOS**: `$TMPDIR/osu-{scan,watch}.log` (type `echo $TMPDIR` in Terminal to get the actual location)
 * **Linux**: `/tmp/osu-{scan,watch}.log`
 
