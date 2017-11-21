@@ -11,6 +11,10 @@ This version runs continuously, and uploads scores whenever a change is made to 
 `darwin` means MacOS, `386` means 32-bit, and `amd64` means 64-bit.  
 Regardless of the version you downloaded, you can run it by simply executing the file (double clicking on Windows).
 
+## Troubleshooting
+
+On certain rare occasions, your database files can't be parsed. If you see a lot of weird messages such as `map XXX: EOF`, a good first step is to refresh your map database from osu! by pressing `F5` in the beatmap selection menu. 
+
 ## `score.db` Updates
 
 When osu! is running, your score database (`scores.db`) is not updated after each play, it's only modified when you exit osu!. This means that there's no use trying to upload your scores after each play, unless you want to restart osu! every time.
