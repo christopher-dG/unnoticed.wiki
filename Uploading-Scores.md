@@ -6,14 +6,14 @@ This is the simpler of the two. When you run this program, your scores are uploa
 
 ## `osu-watch`
 
-This version runs continuously, and uploads scores whenever a change is made to your scores database file (`scores.db`). You can leave this running in the background and forget about it.
+This version runs continuously, and uploads scores whenever a change is made to your score database file (`scores.db`). You can leave this running in the background and forget about it.
 
 `darwin` means MacOS, `386` means 32-bit, and `amd64` means 64-bit.  
 Regardless of the version you downloaded, you can run it by simply executing the file (double clicking on Windows).
 
 ## `score.db` Updates
 
-When osu! is running, your scores database (`scores.db`) is not updated after each play, it's only modified when you exit osu!. This means that there's no use trying to upload your scores after each play, unless you want to restart osu! every time.
+When osu! is running, your score database (`scores.db`) is not updated after each play, it's only modified when you exit osu!. This means that there's no use trying to upload your scores after each play, unless you want to restart osu! every time.
 
 ## osu! Install Folder
 
