@@ -1,33 +1,28 @@
-Before uploading your scores, you will need to download a small program which can be found on the [release page](https://github.com/christopher-dG/unnoticed/releases/latest). There are two options:
+## `unnoticed(.exe)`
 
-## `osu-scan`
+Before uploading your scores, you will need to download a small program which can be found on the [release page](https://github.com/christopher-dG/unnoticed/releases/latest).
+When you run this program, your scores are uploaded, immediately, and then it begins to monitor your scores database for changes. When new changes are detected, your scores are uploaded again, and it returns again to the waiting state. To exit, you can press Ctrl-C at any time.
 
-This is the simpler of the two. When you run this program, your scores are uploaded, and then the program exits. You need to run this any time you wish to upload new scores.
-
-## `osu-watch`
-
-This version runs continuously, and uploads scores whenever a change is made to your score database file (`scores.db`). You can leave this running in the background and forget about it.
-
-`darwin` means MacOS, `386` means 32-bit, and `amd64` means 64-bit.  
+In case you're wondering which version to download: `darwin` means MacOS/OSX, `386` means 32-bit, and `amd64` means 64-bit.  
 Regardless of the version you downloaded, you can run it by simply executing the file (double clicking on Windows).
 
 ## osu! Install Folder
 
 Your osu! database files (`osu!.db` and `scores.db`) are expected to be in the following locations:
 
-* **Windows**: `C:\Program Files (x86)\osu!\` or `C:\Users\YourUsername\AppData\Local\osu!\`
+* **Windows**: `C:\Program Files (x86)\osu!\`, `C:\Users\YourUsername\AppData\Local\osu!\`, or `C:\osu!\`
 * **MacOS**: `/Applications/osu!.app/Contents/Resources/drive_c/Program Files/osu!/`
 * **Linux**: `./` (whichever directory you ran the program from)
 
-If this is not the case, then you will be prompted to enter the directory location when you run the program.
+If this is not the case, then you will be prompted to enter the install location when you run the program.
 If that's too much hassle, you can set a system variable called `OSU_ROOT` containing the location. For more information about that, see [[Setting Environment Variables|setting-environment-variables]].
 
 ## Log File
 
 All of the program's output is saved in a log file. It can be found here:
-* **Windows**: `C:\Users\YourUsername\AppData\Local\Temp\osu-{scan,watch}.log`
-* **MacOS**: `$TMPDIR/osu-{scan,watch}.log` (type `echo $TMPDIR` in Terminal to get the actual location)
-* **Linux**: `/tmp/osu-{scan,watch}.log`
+* **Windows**: `C:\Users\YourUsername\AppData\Local\Temp\unnoticed.log`
+* **MacOS**: `$TMPDIR/unnoticed.log` (type `echo $TMPDIR` in Terminal to get the actual location)
+* **Linux**: `/tmp/unnoticed.log`
 
 ## Troubleshooting
 
