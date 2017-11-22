@@ -5,7 +5,7 @@ If you're arriving here for the first time, you'll probably want to have a skim 
 # Contents
 
 * [[Uploading Scores|uploading-scores]]
-  * [[unnoticed Executable|uploading-scores#unnoticed-executable]]
+  * [[unnoticed(.exe)|uploading-scores#unnoticedexe]]
   * [[osu! Install Folder|uploading-scores#osu-install-folder]]
   * [[Log File|uploading-scores#log-file]]
   * [[Troubleshooting|uploading-scores#troubleshooting]]
