@@ -37,7 +37,7 @@ If you see a lot of weird messages such as `map 123: ABC`, a good first step is 
 
 It would appear that on MacOS, `osu!.db` follows a slightly different format and as such needs to be parsed with a different method. This is accounted for, but if you are having problems, it could be that your database file actually follows the normal format. To use the default parsing method on MacOS, set the `UNNOTICED_FORCE_DEFAULT_PARSING` environment variable to any value (see [[Setting Environment Variables|setting-environment-variables]] if necessary) and then try again.
 
-## `score.db` Updates
+## `scores.db` Updates
 
 When osu! is running, your score database (`scores.db`) is not updated after each play, it's only modified when you exit osu!. This means that there's no use trying to upload your scores after each play, unless you want to restart osu! every time.
 
