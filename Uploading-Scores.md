@@ -1,10 +1,10 @@
 ## `unnoticed(.exe)`
 
 Before uploading your scores, you will need to download a small program which can be found on the [release page](https://github.com/christopher-dG/unnoticed/releases/latest).
-When you run this program, your scores are uploaded, immediately, and then it begins to monitor your scores database for changes. When new changes are detected, your scores are uploaded again, and it returns again to the waiting state. To exit, you can press Ctrl-C at any time.
+When you run this program, your scores are uploaded immediately, and then it begins to monitor your scores database for changes. When new changes are detected, your scores are uploaded again, and it returns to the waiting state. To exit, you can press Ctrl-C at any time.
 
 In case you're wondering which version to download: `darwin` means MacOS/OSX, `386` means 32-bit, and `amd64` means 64-bit.  
-Regardless of the version you downloaded, you can run it by simply executing the file (double clicking on Windows).
+Regardless of the version you have, you can run it by simply executing the file (double clicking on Windows).
 
 ## osu! Install Folder
 
@@ -26,7 +26,7 @@ All of the program's output is saved in a log file. It can be found here:
 
 ## Troubleshooting
 
-If you see a lot of weird messages such as `map 123: ABC`, a good first step is to refresh your map database from osu! by pressing `F5` in the beatmap selection menu. If that still doesn't work, feel free to ask for help in a [new issue](https://github.com/christopher-dG/unnoticed/issues/new) or on [Discord](https://discord.gg/MbJpPMG). However if you're on MacOS, do read [MacOS/OSX](#macososx) first.
+If you see a lot of weird messages such as `scores.db score 123 on map 456: ABC`, a good first step is to refresh your map database from osu! by pressing `F5` in the beatmap selection menu(note that this might take some time if you have a lot of beatmaps, and you won't be able to play while it's in progress) and then try again. If that still doesn't work, feel free to ask for help in a [new issue](https://github.com/christopher-dG/unnoticed/issues/new) or on [Discord](https://discord.gg/MbJpPMG). However if you're on MacOS, do read [MacOS/OSX](#macososx) first.
 
 ## MacOS/OSX
 
