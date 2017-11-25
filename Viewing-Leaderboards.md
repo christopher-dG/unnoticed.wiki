@@ -6,7 +6,7 @@ There is a public [Discord server](https://discord.gg/F8GqFMF) where you can see
 
 ## Userscript
 
-To view leaderboards on the osu! website, you can install this [userscript](https://github.com/christopher-dG/unnoticed/raw/master/contrib/userscript/unnoticed.user.js). To do so, you'll need a script manager like [Tampermonkey](https://tampermonkey.net/). There are some reported incompatibilities with [osuplus](https://osu.ppy.sh/forum/t/408541), so things might not work if you have that installed.
+To view leaderboards on the osu! website, you can install this [userscript](https://github.com/christopher-dG/unnoticed/raw/master/contrib/userscript/unnoticed.user.js). To do so, you'll need a script manager like [Tampermonkey](https://tampermonkey.net/). There are some reported incompatibilities with [osuplus](https://osu.ppy.sh/forum/t/408541), so things might not work if you have that installed. In the meantime, we're searching for a workaround!
 
 ## Outdated Scores/Reporting
 
