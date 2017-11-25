@@ -29,7 +29,8 @@ The response body comes in JSON format:
         "fc": false,  # Perfect combo (missed sliderends turn this false)
         "mods": 0,  #  Bitwise combination of mods (https://github.com/ppy/osu-api/wiki#mods)
         "date": 1492835820,  # Unix timestamp of the play date
-        "outdated": false  # true if the beatmap was modified after this play
+        "outdated": false,  # true if the beatmap was modified after this play
+        "pp": 103.2453284323  # null if pp could not be calculated (Taiko, modded Mania and modded CTB)
       }
     ]
   }
