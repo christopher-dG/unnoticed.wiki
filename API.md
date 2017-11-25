@@ -37,5 +37,5 @@ The response body comes in JSON format:
 }
 ```
 
-Note that the beatmap ID keys inside `scores` are strings rather than integers
+Note that there is no limit on the number of scores by the same player that can be returned. Additionally, the beatmap ID keys inside `scores` are strings rather than integers
 (more information on why [here](https://stackoverflow.com/a/1451857)).
