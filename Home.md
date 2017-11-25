@@ -2,6 +2,8 @@
 
 If you're arriving here for the first time, you'll probably want to have a skim through the first few sections of [[Uploading Scores|uploading-scores]], and then check out [[Viewing Leaderboards|viewing-leaderboards]].
 
+**Note**: Currently, only unrestricted players can submit their scores. If you're banned and want to participate, please let me know on [Discord](https://discord.gg/F8GqFMF). If there's sufficient interest I can look into making accommodations.
+
 # Contents
 
 * [[Uploading Scores|uploading-scores]]
