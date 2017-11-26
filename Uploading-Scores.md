@@ -1,4 +1,4 @@
-## `unnoticed(.exe)`
+## Downloads
 
 Before uploading your scores, you will need to download a small program which can be found on the [release page](https://github.com/christopher-dG/unnoticed/releases/latest).
 When you run this program, your scores are uploaded immediately, and then it begins to monitor your scores database for changes. When new changes are detected, your scores are uploaded again, and it returns to the waiting state. To exit, you can press Ctrl-C at any time.
